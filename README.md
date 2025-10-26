@@ -36,10 +36,10 @@ The main application (`hosp_app.py`) integrates three modules: `patient_helper`,
 ## How to Run (Development)
 
 1.  Clone this repository:
-    `git clone https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git`
+    `https://github.com/sharmadakshayani/Secure_Medical_Center_App.git`
 
 2.  Navigate to the project directory:
-    `cd YOUR-REPO-NAME`
+    `cd Secure_Medical_Center_App`
 
 3.  Create and activate a Python virtual environment:
     `python -m venv .venv`
