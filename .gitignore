@@ -1,0 +1,18 @@
+# Virtual environment
+.venv/
+
+# Sensitive folders (ignore contents but keep structure)
+keys/*
+!keys/.gitkeep
+
+data/*
+!data/.gitkeep
+
+encrypted_data/*
+!encrypted_data/.gitkeep
+
+flask_session/
+
+# Python cache
+__pycache__/
+*.pyc
